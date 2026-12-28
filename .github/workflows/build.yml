@@ -1,0 +1,31 @@
+name: Build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: 'gradle'
+      - name: Build debug APK
+        run: |
+          chmod +x gradlew
+          ./gradlew :mobile:assembleStmobileDebug --stacktrace
+      - name: Collect and hash
+        run: |
+          mkdir -p dist
+          find mobile/build/outputs -name "*.apk" -exec cp {} dist/ \;
+          ls -l dist
+          cd dist && sha256sum *.apk | tee SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: codEEnum-MultiYouTube-android-debug
+          path: dist/

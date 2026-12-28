@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="update_urls">
+        <!-- codEEnum Multi-YouTube: updates only from codEEnum releases. -->
+        <item>https://github.com/AgentAnam/codEEnum-MultiYouTube/releases/latest/download/codEEnum-MultiYouTube.json</item>
+    </string-array>
+</resources>
