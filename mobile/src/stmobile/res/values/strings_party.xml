@@ -16,7 +16,7 @@
     <string name="party_code_hint">Code or link</string>
     <string name="party_bad_code">That is not a party code. It has six letters and numbers.</string>
     <string name="party_share">Share link</string>
-    <string name="party_share_text">Watch and listen with me on MeeTube: %1$s</string>
+    <string name="party_share_text">Watch and listen with me on codEEnum Multi-YouTube: %1$s</string>
     <string name="party_end">End party</string>
     <string name="party_leave">Leave party</string>
     <string name="party_connecting">Connecting…</string>

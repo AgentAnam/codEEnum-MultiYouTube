@@ -3,7 +3,7 @@
 <resources>
     <string name="party_chat">Czat</string>
     <string name="party_chat_hint">Wiadomość, @ aby wspomnieć</string>
-    <string name="party_chat_note">Wszyscy na imprezie mogą to czytać. Wiadomości przechodzą przez serwer MeeTube, nie są szyfrowane end-to-end i znikają, gdy impreza się kończy.</string>
+    <string name="party_chat_note">Wszyscy na imprezie mogą to czytać. Wiadomości przechodzą przez serwer codEEnum Multi-YouTube, nie są szyfrowane end-to-end i znikają, gdy impreza się kończy.</string>
     <string name="party_chat_slow">Poczekaj kilka sekund przed następną</string>
     <string name="party_chat_react">Zareaguj: %s</string>
     <string name="party_chat_delete">Usuń u wszystkich</string>

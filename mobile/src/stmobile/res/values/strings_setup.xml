@@ -8,13 +8,13 @@
     <string name="setup_next">Next</string>
     <string name="setup_finish">Start watching</string>
     <string name="setup_done">Done</string>
-    <string name="setup_welcome_title">Welcome to MeeTube</string>
+    <string name="setup_welcome_title">Welcome to codEEnum Multi-YouTube</string>
     <string name="setup_welcome_text">A minute here, and the app is set up for you and your phone.</string>
     <string name="setup_welcome_perf">Effects matched to this phone</string>
     <string name="setup_welcome_look">Theme, colour and layout</string>
     <string name="setup_welcome_watch">Skips, Shorts and background play</string>
     <string name="setup_perf_title">Tuned for your phone</string>
-    <string name="setup_perf_text">MeeTube checked your phone and picked the effects it should run smoothly. You can choose another level.</string>
+    <string name="setup_perf_text">codEEnum Multi-YouTube checked your phone and picked the effects it should run smoothly. You can choose another level.</string>
     <string name="setup_perf_note">You can change each effect later in Settings.</string>
     <string name="setup_spec_gb">%1$d GB</string>
     <string name="setup_spec_ghz">%1$s GHz</string>
@@ -36,7 +36,7 @@
     <string name="setup_watch_text">Turn on what you like. All of this is in Settings too.</string>
     <string name="setup_shorts">Show Shorts</string>
     <string name="setup_shorts_text">Off, there are no Shorts anywhere in the app</string>
-    <string name="setup_background_text">The sound keeps playing when you leave MeeTube or lock the screen</string>
+    <string name="setup_background_text">The sound keeps playing when you leave codEEnum Multi-YouTube or lock the screen</string>
     <string name="setup_account_title">Almost there</string>
     <string name="setup_account_text">Everything here is optional. Tap what you want.</string>
     <string name="setup_account_note">You can sign in or allow these later too.</string>

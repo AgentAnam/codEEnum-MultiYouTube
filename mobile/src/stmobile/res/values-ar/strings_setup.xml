@@ -8,13 +8,13 @@
     <string name="setup_next">التالي</string>
     <string name="setup_finish">ابدأ المشاهدة</string>
     <string name="setup_done">تم</string>
-    <string name="setup_welcome_title">مرحبًا بك في MeeTube</string>
+    <string name="setup_welcome_title">مرحبًا بك في codEEnum Multi-YouTube</string>
     <string name="setup_welcome_text">دقيقة واحدة ويصبح التطبيق جاهزًا لك ولهاتفك.</string>
     <string name="setup_welcome_perf">مؤثرات تناسب هذا الهاتف</string>
     <string name="setup_welcome_look">المظهر واللون والتخطيط</string>
     <string name="setup_welcome_watch">التخطي وShorts والتشغيل في الخلفية</string>
     <string name="setup_perf_title">مضبوط لهاتفك</string>
-    <string name="setup_perf_text">فحص MeeTube هاتفك واختار المؤثرات التي يُفترض أن تعمل بسلاسة. يمكنك اختيار مستوى آخر.</string>
+    <string name="setup_perf_text">فحص codEEnum Multi-YouTube هاتفك واختار المؤثرات التي يُفترض أن تعمل بسلاسة. يمكنك اختيار مستوى آخر.</string>
     <string name="setup_perf_note">يمكنك تغيير كل مؤثر لاحقًا من الإعدادات.</string>
     <string name="setup_spec_gb">%1$d غيغابايت</string>
     <string name="setup_spec_ghz">%1$s غيغاهرتز</string>
@@ -36,7 +36,7 @@
     <string name="setup_watch_text">فعّل ما يعجبك. كل هذا موجود في الإعدادات أيضًا.</string>
     <string name="setup_shorts">إظهار Shorts</string>
     <string name="setup_shorts_text">عند الإيقاف لا تظهر Shorts في أي مكان في التطبيق</string>
-    <string name="setup_background_text">يستمر الصوت عند مغادرة MeeTube أو قفل الشاشة</string>
+    <string name="setup_background_text">يستمر الصوت عند مغادرة codEEnum Multi-YouTube أو قفل الشاشة</string>
     <string name="setup_account_title">أوشكنا على الانتهاء</string>
     <string name="setup_account_text">كل ما هنا اختياري. اضغط على ما تريد.</string>
     <string name="setup_account_note">يمكنك أيضًا تسجيل الدخول أو السماح بهذه لاحقًا.</string>

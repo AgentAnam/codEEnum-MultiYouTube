@@ -16,7 +16,7 @@
     <string name="party_code_hint">Код или ссылка</string>
     <string name="party_bad_code">Это не код вечеринки. В нём шесть букв и цифр.</string>
     <string name="party_share">Поделиться ссылкой</string>
-    <string name="party_share_text">Смотри и слушай вместе со мной в MeeTube: %1$s</string>
+    <string name="party_share_text">Смотри и слушай вместе со мной в codEEnum Multi-YouTube: %1$s</string>
     <string name="party_end">Завершить вечеринку</string>
     <string name="party_leave">Покинуть вечеринку</string>
     <string name="party_connecting">Подключение…</string>

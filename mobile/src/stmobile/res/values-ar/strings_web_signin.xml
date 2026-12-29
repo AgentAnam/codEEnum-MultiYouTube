@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="mobile_web_signin_title">تسجيل الدخول إلى YouTube</string>
-    <string name="mobile_web_signin_privacy">هذه صفحة Google نفسها. لا يرى MeeTube كلمة مرورك أبدًا.</string>
+    <string name="mobile_web_signin_privacy">هذه صفحة Google نفسها. لا يرى codEEnum Multi-YouTube كلمة مرورك أبدًا.</string>
     <string name="mobile_web_signin_loading">جارٍ فتح Google</string>
     <string name="mobile_web_signin_finishing">جارٍ إنهاء تسجيل الدخول</string>
     <string name="mobile_web_signin_failed">تعذّر إنهاء تسجيل الدخول إلى YouTube. تحقّق من الاتصال وأعِد المحاولة.</string>
@@ -13,7 +13,7 @@
     <string name="mobile_web_signin_google">تسجيل الدخول باستخدام Google</string>
     <string name="mobile_web_signin_not_now">ليس الآن</string>
     <string name="mobile_web_signin_sign_out">هل تريد تسجيل الخروج من YouTube على الويب؟</string>
-    <string name="mobile_web_signin_sign_out_confirm">ستحتاج إلى تسجيل الدخول مجددًا لإرسال رسائل المحادثة المباشرة. يبقى تسجيل دخولك الحالي إلى MeeTube كما هو.</string>
+    <string name="mobile_web_signin_sign_out_confirm">ستحتاج إلى تسجيل الدخول مجددًا لإرسال رسائل المحادثة المباشرة. يبقى تسجيل دخولك الحالي إلى codEEnum Multi-YouTube كما هو.</string>
     <string name="mobile_web_signin_sign_out_failed">تعذّر تسجيل الخروج. أعِد المحاولة.</string>
     <string name="mobile_web_signin_signed_out">تم تسجيل الخروج من YouTube على الويب</string>
     <string name="mobile_web_signin_add">إضافة حساب ويب</string>

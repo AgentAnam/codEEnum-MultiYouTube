@@ -3,13 +3,11 @@
 codEEnum Multi-YouTube is a free, open-source Android YouTube client
 with multi-account support, by codEEnum.
 
-Version **1.0.0-beta.1** (prerelease, debug-signed APK). Runtime,
-sign-in and multi-account behaviour are not yet device-tested by the
-codEEnum team; please report issues.
+Version **1.0.0-beta.2** (prerelease, debug-signed APK). Beta testing in progress; please report issues.
 
 ## Download
 
-https://github.com/AgentAnam/codEEnum-MultiYouTube/releases/tag/v1.0.0-beta.1
+https://github.com/AgentAnam/codEEnum-MultiYouTube/releases/tag/v1.0.0-beta.2
 
 Verify the APK SHA-256 against the release notes before installing.
 

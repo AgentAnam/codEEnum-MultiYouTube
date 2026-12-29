@@ -15,7 +15,7 @@
     <string name="meetune_sleep_running">مؤقّت النوم · %1$s</string>
     <string name="meetune_account">الحساب والإعدادات</string>
     <string name="meetune_add_account">إضافة حساب</string>
-    <string name="meetune_to_meetube">العودة إلى MeeTube</string>
+    <string name="meetune_to_meetube">العودة إلى codEEnum Multi-YouTube</string>
     <string name="meetune_show_all">عرض الكل</string>
     <string name="meetune_more">المزيد</string>
     <string name="meetune_play">تشغيل</string>
@@ -32,7 +32,7 @@
     <string name="meetune_widget_pill">كبسولة MeeTune</string>
     <string name="meetune_widget_pill_desc">كبسولة رفيعة فيها الأغنية وزر التشغيل العشوائي</string>
     <string name="meetune_set_widgets">الأدوات المصغّرة</string>
-    <string name="meetune_widgets_note">اضغط مطوّلًا على شاشتك الرئيسية، ثم انقر على «الأدوات» واختر MeeTube لإضافة غلاف MeeTune أو كبسولة MeeTune. عندما لا يكون هناك شيء قيد التشغيل، تظهر آخر أغنية متوقفة حيث تركتها.</string>
+    <string name="meetune_widgets_note">اضغط مطوّلًا على شاشتك الرئيسية، ثم انقر على «الأدوات» واختر codEEnum Multi-YouTube لإضافة غلاف MeeTune أو كبسولة MeeTune. عندما لا يكون هناك شيء قيد التشغيل، تظهر آخر أغنية متوقفة حيث تركتها.</string>
     <string name="meetune_mood">اختر مزاجك</string>
     <string name="meetune_because_played">لأنك استمعت إلى</string>
     <string name="meetune_error">تعذّر الوصول إلى YouTube Music.</string>
@@ -55,10 +55,10 @@
     <string name="meetune_set_customize">التخصيص</string>
     <string name="meetune_set_brand_name">اسم MeeTune بجانب الشعار</string>
     <string name="meetune_set_brand_name_summary">عند إيقافه، يظهر القلب وحده في زاوية الصفحة الرئيسية</string>
-    <string name="meetune_link_meetube">MeeTube ←</string>
+    <string name="meetune_link_meetube">codEEnum Multi-YouTube ←</string>
     <string name="meetune_link_meetune">MeeTune ←</string>
     <string name="meetune_home_hint">انقر على الرمز للانتقال إلى MeeTune</string>
-    <string name="meetune_meetube_hint">انقر على الرمز للانتقال إلى MeeTube</string>
+    <string name="meetune_meetube_hint">انقر على الرمز للانتقال إلى codEEnum Multi-YouTube</string>
     <string name="meetune_cached">الأغاني المخزّنة مؤقتًا</string>
     <string name="meetune_cached_summary">تعمل بدون شبكة</string>
     <string name="meetune_local">موسيقى الهاتف</string>
@@ -145,7 +145,7 @@
     <string name="meetune_eq">موازن صوت MeeTune</string>
     <string name="meetune_eq_sound">الصوت</string>
     <string name="meetune_eq_off">غير مفعّل</string>
-    <string name="meetune_eq_note">يضبط صوت أغاني MeeTune داخل التطبيق قبل وصوله إلى الهاتف. تحتفظ فيديوهات MeeTube بصوتها.</string>
+    <string name="meetune_eq_note">يضبط صوت أغاني MeeTune داخل التطبيق قبل وصوله إلى الهاتف. تحتفظ فيديوهات codEEnum Multi-YouTube بصوتها.</string>
     <string name="meetune_eq_dynamic">ديناميكي</string>
     <string name="meetune_eq_manual">يدوي</string>
     <string name="meetune_eq_tone">النغمة</string>
@@ -300,7 +300,7 @@
     <string name="meetune_lyrics_line">الكلمات فوق شريط الأغنية</string>
     <string name="meetune_lyrics_line_summary">السطر الذي يُغنّى الآن فوق شريط الأغنية. عند إيقافه تبقى الكلمات على بُعد نقرة من زر الكلمات</string>
     <string name="meetune_word_lyrics">الكلمات كلمة بكلمة</string>
-    <string name="meetune_word_lyrics_summary">تضيء كل كلمة عند غنائها إذا كان توقيت الكلمات متوفّرًا. عند إيقافه يضيء السطر كاملًا مرة واحدة. ينطبق على كلمات الأغاني في MeeTube أيضًا</string>
+    <string name="meetune_word_lyrics_summary">تضيء كل كلمة عند غنائها إذا كان توقيت الكلمات متوفّرًا. عند إيقافه يضيء السطر كاملًا مرة واحدة. ينطبق على كلمات الأغاني في codEEnum Multi-YouTube أيضًا</string>
     <string name="meetune_smooth_switch_summary">عند التخطّي أو الرجوع أو اختيار أغنية أخرى، تتلاشى الأغنية الحالية وتظهر التالية تدريجيًا</string>
     <string name="meetune_bit_perfect">محوّل USB DAC بدقة كاملة</string>
     <string name="meetune_bit_perfect_summary">عند توصيل محوّل USB DAC تصل إليه الأغاني دون تعديل وبمعدل عيّناتها الأصلي، متجاوزةً مازج Android. يبدأ مع الأغنية التالية. لإشارة نقية أبقِ الموازن مسطّحًا والصوت المكاني متوقفًا ومستوى الصوت 100%</string>
@@ -342,7 +342,7 @@
     <string name="meetune_smooth_switch_hint">هل يبدو الانتقال بين الأغاني بطيئًا؟ أوقف «انتقال سلس بين الأغاني» في إعدادات MeeTune</string>
     <string name="meetune_speed_dial_summary">يعرض «استمع مجددًا» في الصفحة الرئيسية كصفحات من المربعات، تسعة في كل نظرة</string>
     <string name="meetune_home_shortcut">إضافة إلى الشاشة الرئيسية</string>
-    <string name="meetune_home_shortcut_summary">رمز MeeTune يفتح MeeTune مباشرةً. يظهر أيضًا في القائمة عند الضغط مطوّلًا على رمز MeeTube.</string>
+    <string name="meetune_home_shortcut_summary">رمز MeeTune يفتح MeeTune مباشرةً. يظهر أيضًا في القائمة عند الضغط مطوّلًا على رمز codEEnum Multi-YouTube.</string>
     <string name="meetune_set_playback">التشغيل</string>
     <string name="meetune_stream_high">عالية</string>
     <string name="meetune_stream_high_summary">أفضل صوت متوفّر للأغنية، حتى 160 كيلوبت/ث تقريبًا</string>

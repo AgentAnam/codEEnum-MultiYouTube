@@ -8,13 +8,13 @@
     <string name="setup_next">Dalej</string>
     <string name="setup_finish">Zacznij oglądać</string>
     <string name="setup_done">Gotowe</string>
-    <string name="setup_welcome_title">Witaj w MeeTube</string>
+    <string name="setup_welcome_title">Witaj w codEEnum Multi-YouTube</string>
     <string name="setup_welcome_text">Minuta i aplikacja jest gotowa dla Ciebie i Twojego telefonu.</string>
     <string name="setup_welcome_perf">Efekty dobrane do tego telefonu</string>
     <string name="setup_welcome_look">Motyw, kolor i układ</string>
     <string name="setup_welcome_watch">Pomijanie, Shorts i odtwarzanie w tle</string>
     <string name="setup_perf_title">Dopasowane do Twojego telefonu</string>
-    <string name="setup_perf_text">MeeTube sprawdził telefon i wybrał efekty, które powinny działać płynnie. Możesz wybrać inny poziom.</string>
+    <string name="setup_perf_text">codEEnum Multi-YouTube sprawdził telefon i wybrał efekty, które powinny działać płynnie. Możesz wybrać inny poziom.</string>
     <string name="setup_perf_note">Każdy efekt możesz później zmienić w Ustawieniach.</string>
     <string name="setup_spec_gb">%1$d GB</string>
     <string name="setup_spec_ghz">%1$s GHz</string>
@@ -36,7 +36,7 @@
     <string name="setup_watch_text">Włącz to, co lubisz. Wszystko jest też w Ustawieniach.</string>
     <string name="setup_shorts">Pokazuj Shorts</string>
     <string name="setup_shorts_text">Po wyłączeniu w aplikacji nie ma nigdzie Shorts</string>
-    <string name="setup_background_text">Dźwięk gra dalej po wyjściu z MeeTube lub zablokowaniu ekranu</string>
+    <string name="setup_background_text">Dźwięk gra dalej po wyjściu z codEEnum Multi-YouTube lub zablokowaniu ekranu</string>
     <string name="setup_account_title">Prawie gotowe</string>
     <string name="setup_account_text">Wszystko tutaj jest opcjonalne. Dotknij tego, co chcesz.</string>
     <string name="setup_account_note">Możesz też zalogować się lub zezwolić na to później.</string>

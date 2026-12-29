@@ -8,13 +8,13 @@
     <string name="setup_next">Avançar</string>
     <string name="setup_finish">Começar a assistir</string>
     <string name="setup_done">Concluir</string>
-    <string name="setup_welcome_title">Boas-vindas ao MeeTube</string>
+    <string name="setup_welcome_title">Boas-vindas ao codEEnum Multi-YouTube</string>
     <string name="setup_welcome_text">Um minuto aqui e o app fica pronto para você e seu celular.</string>
     <string name="setup_welcome_perf">Efeitos certos para este celular</string>
     <string name="setup_welcome_look">Tema, cor e layout</string>
     <string name="setup_welcome_watch">Pulos, Shorts e reprodução em segundo plano</string>
     <string name="setup_perf_title">Ajustado para o seu celular</string>
-    <string name="setup_perf_text">O MeeTube verificou seu celular e escolheu os efeitos que ele deve rodar com fluidez. Você pode escolher outro nível.</string>
+    <string name="setup_perf_text">O codEEnum Multi-YouTube verificou seu celular e escolheu os efeitos que ele deve rodar com fluidez. Você pode escolher outro nível.</string>
     <string name="setup_perf_note">Você pode mudar cada efeito depois nas Configurações.</string>
     <string name="setup_spec_gb">%1$d GB</string>
     <string name="setup_spec_ghz">%1$s GHz</string>
@@ -36,7 +36,7 @@
     <string name="setup_watch_text">Ative o que quiser. Tudo isso também está nas Configurações.</string>
     <string name="setup_shorts">Mostrar Shorts</string>
     <string name="setup_shorts_text">Desativado, não há Shorts em nenhum lugar do app</string>
-    <string name="setup_background_text">O som continua quando você sai do MeeTube ou bloqueia a tela</string>
+    <string name="setup_background_text">O som continua quando você sai do codEEnum Multi-YouTube ou bloqueia a tela</string>
     <string name="setup_account_title">Quase lá</string>
     <string name="setup_account_text">Tudo aqui é opcional. Toque no que quiser.</string>
     <string name="setup_account_note">Você também pode fazer login ou permitir isso depois.</string>

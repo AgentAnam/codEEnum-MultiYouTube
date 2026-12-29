@@ -8,13 +8,13 @@
     <string name="setup_next">Tiếp</string>
     <string name="setup_finish">Bắt đầu xem</string>
     <string name="setup_done">Xong</string>
-    <string name="setup_welcome_title">Chào mừng đến với MeeTube</string>
+    <string name="setup_welcome_title">Chào mừng đến với codEEnum Multi-YouTube</string>
     <string name="setup_welcome_text">Chỉ một phút là ứng dụng sẵn sàng cho bạn và điện thoại của bạn.</string>
     <string name="setup_welcome_perf">Hiệu ứng phù hợp với điện thoại này</string>
     <string name="setup_welcome_look">Giao diện, màu sắc và bố cục</string>
     <string name="setup_welcome_watch">Bỏ qua đoạn, Shorts và phát trong nền</string>
     <string name="setup_perf_title">Tối ưu cho điện thoại của bạn</string>
-    <string name="setup_perf_text">MeeTube đã kiểm tra điện thoại và chọn những hiệu ứng có thể chạy mượt. Bạn có thể chọn mức khác.</string>
+    <string name="setup_perf_text">codEEnum Multi-YouTube đã kiểm tra điện thoại và chọn những hiệu ứng có thể chạy mượt. Bạn có thể chọn mức khác.</string>
     <string name="setup_perf_note">Bạn có thể đổi từng hiệu ứng sau trong Cài đặt.</string>
     <string name="setup_spec_gb">%1$d GB</string>
     <string name="setup_spec_ghz">%1$s GHz</string>
@@ -36,7 +36,7 @@
     <string name="setup_watch_text">Bật những gì bạn thích. Tất cả cũng có trong Cài đặt.</string>
     <string name="setup_shorts">Hiện Shorts</string>
     <string name="setup_shorts_text">Khi tắt, ứng dụng sẽ không có Shorts ở bất cứ đâu</string>
-    <string name="setup_background_text">Âm thanh vẫn phát khi bạn rời MeeTube hoặc khóa màn hình</string>
+    <string name="setup_background_text">Âm thanh vẫn phát khi bạn rời codEEnum Multi-YouTube hoặc khóa màn hình</string>
     <string name="setup_account_title">Sắp xong rồi</string>
     <string name="setup_account_text">Mọi thứ ở đây đều không bắt buộc. Chạm vào mục bạn muốn.</string>
     <string name="setup_account_note">Bạn cũng có thể đăng nhập hoặc cho phép sau.</string>

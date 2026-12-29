@@ -8,13 +8,13 @@
     <string name="setup_next">Далее</string>
     <string name="setup_finish">Начать просмотр</string>
     <string name="setup_done">Готово</string>
-    <string name="setup_welcome_title">Добро пожаловать в MeeTube</string>
+    <string name="setup_welcome_title">Добро пожаловать в codEEnum Multi-YouTube</string>
     <string name="setup_welcome_text">Одна минута, и приложение настроено для вас и вашего телефона.</string>
     <string name="setup_welcome_perf">Эффекты под этот телефон</string>
     <string name="setup_welcome_look">Тема, цвет и вид</string>
     <string name="setup_welcome_watch">Пропуски, Shorts и фоновое воспроизведение</string>
     <string name="setup_perf_title">Настроено под ваш телефон</string>
-    <string name="setup_perf_text">MeeTube проверил телефон и выбрал эффекты, которые должны работать плавно. Можно выбрать другой уровень.</string>
+    <string name="setup_perf_text">codEEnum Multi-YouTube проверил телефон и выбрал эффекты, которые должны работать плавно. Можно выбрать другой уровень.</string>
     <string name="setup_perf_note">Каждый эффект можно изменить позже в настройках.</string>
     <string name="setup_spec_gb">%1$d ГБ</string>
     <string name="setup_spec_ghz">%1$s ГГц</string>
@@ -36,7 +36,7 @@
     <string name="setup_watch_text">Включите то, что нравится. Всё это есть и в настройках.</string>
     <string name="setup_shorts">Показывать Shorts</string>
     <string name="setup_shorts_text">Если выключить, Shorts не будет нигде в приложении</string>
-    <string name="setup_background_text">Звук продолжает играть, когда вы выходите из MeeTube или блокируете экран</string>
+    <string name="setup_background_text">Звук продолжает играть, когда вы выходите из codEEnum Multi-YouTube или блокируете экран</string>
     <string name="setup_account_title">Почти готово</string>
     <string name="setup_account_text">Всё здесь по желанию. Нажмите на то, что нужно.</string>
     <string name="setup_account_note">Войти или разрешить это можно и позже.</string>

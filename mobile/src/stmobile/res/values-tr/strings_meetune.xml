@@ -53,7 +53,7 @@
     <string name="meetune_sleep_running">Uyku zamanlayıcısı · %1$s</string>
     <string name="meetune_account">Hesap ve ayarlar</string>
     <string name="meetune_add_account">Hesap ekle</string>
-    <string name="meetune_to_meetube">MeeTube\'a dön</string>
+    <string name="meetune_to_meetube">codEEnum Multi-YouTube\'a dön</string>
     <string name="meetune_show_all">Tümünü göster</string>
     <string name="meetune_more">Daha fazla</string>
     <string name="meetune_play">Oynat</string>
@@ -70,7 +70,7 @@
     <string name="meetune_widget_pill">MeeTune hap</string>
     <string name="meetune_widget_pill_desc">Şarkı ve karıştır düğmesiyle ince bir hap</string>
     <string name="meetune_set_widgets">Widget\'lar</string>
-    <string name="meetune_widgets_note">MeeTune kapak veya MeeTune hap eklemek için ana ekranına uzun bas, Widget\'lar\'a dokun ve MeeTube\'u seç. Hiçbir şey çalmıyorken son şarkını, bıraktığın yerde duraklatılmış olarak gösterirler.</string>
+    <string name="meetune_widgets_note">MeeTune kapak veya MeeTune hap eklemek için ana ekranına uzun bas, Widget\'lar\'a dokun ve codEEnum Multi-YouTube\'u seç. Hiçbir şey çalmıyorken son şarkını, bıraktığın yerde duraklatılmış olarak gösterirler.</string>
     <string name="meetune_mood">Ruh halini bul</string>
     <string name="meetune_because_played">Dinlediğin için</string>
     <string name="meetune_error">YouTube Music\'e ulaşılamadı.</string>
@@ -93,9 +93,9 @@
     <string name="meetune_set_customize">Özelleştirme</string>
     <string name="meetune_set_brand_name">Logonun yanında MeeTune adı</string>
     <string name="meetune_set_brand_name_summary">Kapalıyken Ana sayfanın köşesinde yalnızca kalp görünür</string>
-    <string name="meetune_link_meetube">MeeTube →</string>
+    <string name="meetune_link_meetube">codEEnum Multi-YouTube →</string>
     <string name="meetune_home_hint">MeeTune\'a geçmek için simgeye dokun</string>
-    <string name="meetune_meetube_hint">MeeTube\'a geçmek için simgeye dokun</string>
+    <string name="meetune_meetube_hint">codEEnum Multi-YouTube\'a geçmek için simgeye dokun</string>
     <string name="meetune_cached">Önbellekteki şarkılar</string>
     <string name="meetune_cached_summary">İnternet olmadan çal</string>
     <string name="meetune_local_folders">Telefondaki müzik klasörleri</string>
@@ -171,7 +171,7 @@
     <string name="meetune_eq">MeeTune Ekolayzır</string>
     <string name="meetune_eq_sound">Ses</string>
     <string name="meetune_eq_off">Kapalı</string>
-    <string name="meetune_eq_note">MeeTune şarkılarını telefona ulaşmadan önce uygulama içinde şekillendirir. MeeTube videoları kendi seslerini korur.</string>
+    <string name="meetune_eq_note">MeeTune şarkılarını telefona ulaşmadan önce uygulama içinde şekillendirir. codEEnum Multi-YouTube videoları kendi seslerini korur.</string>
     <string name="meetune_eq_dynamic">Dinamik</string>
     <string name="meetune_eq_manual">Manuel</string>
     <string name="meetune_eq_tone">Ton</string>
@@ -326,7 +326,7 @@
     <string name="meetune_lyrics_line">Şarkı çubuğunun üstünde sözler</string>
     <string name="meetune_lyrics_line_summary">Söylenen satır, şarkı çubuğunun üstünde. Kapalıyken sözler Şarkı sözleri düğmesiyle bir dokunuş uzakta</string>
     <string name="meetune_word_lyrics">Kelime kelime sözler</string>
-    <string name="meetune_word_lyrics_summary">Sözlerde kelime zamanlaması varsa her kelimeyi söylendiği anda yakar. Kapalıyken satırın tamamı birden yanar. MeeTube\'un sözlerinde de</string>
+    <string name="meetune_word_lyrics_summary">Sözlerde kelime zamanlaması varsa her kelimeyi söylendiği anda yakar. Kapalıyken satırın tamamı birden yanar. codEEnum Multi-YouTube\'un sözlerinde de</string>
     <string name="meetune_smooth_switch_summary">Atladığında, geri gittiğinde veya başka bir şarkı seçtiğinde, çalan şarkı kısılarak biter ve sonraki açılarak gelir</string>
     <string name="meetune_bit_perfect">Bit-perfect USB DAC</string>
     <string name="meetune_bit_perfect_summary">Bir USB DAC takılıyken şarkılar ona dokunulmadan, kendi örnekleme hızlarında, Android\'in karıştırıcısını atlayarak ulaşır. Sonraki şarkıyla başlar. Saf bir sinyal için ekolayzırı düz, Uzamsal sesi kapalı ve Sesi %100\'de tut</string>
@@ -368,7 +368,7 @@
     <string name="meetune_smooth_switch_hint">Şarkı geçişleri yavaş mı geliyor? MeeTune ayarlarından Yumuşak şarkı geçişleri\'ni kapat</string>
     <string name="meetune_speed_dial_summary">Ana sayfadaki Tekrar dinle, kare kutucuklu sayfalar olarak, bir bakışta dokuz tane</string>
     <string name="meetune_home_shortcut">Ana ekrana ekle</string>
-    <string name="meetune_home_shortcut_summary">Doğrudan MeeTune\'a açılan bir MeeTune simgesi. MeeTube\'un simgesine basılı tuttuğunda menüde de bulunur.</string>
+    <string name="meetune_home_shortcut_summary">Doğrudan MeeTune\'a açılan bir MeeTune simgesi. codEEnum Multi-YouTube\'un simgesine basılı tuttuğunda menüde de bulunur.</string>
     <string name="meetune_set_playback">Oynatma</string>
     <string name="meetune_stream_high">Yüksek</string>
     <string name="meetune_stream_high_summary">Bir şarkının sahip olduğu en iyi ses, yaklaşık 160 kbps\'ye kadar</string>

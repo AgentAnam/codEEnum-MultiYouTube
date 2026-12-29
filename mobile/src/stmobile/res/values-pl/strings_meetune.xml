@@ -15,7 +15,7 @@
     <string name="meetune_sleep_running">Wyłącznik czasowy · %1$s</string>
     <string name="meetune_account">Konto i ustawienia</string>
     <string name="meetune_add_account">Dodaj konto</string>
-    <string name="meetune_to_meetube">Wróć do MeeTube</string>
+    <string name="meetune_to_meetube">Wróć do codEEnum Multi-YouTube</string>
     <string name="meetune_show_all">Pokaż wszystko</string>
     <string name="meetune_more">Więcej</string>
     <string name="meetune_play">Odtwórz</string>
@@ -32,7 +32,7 @@
     <string name="meetune_widget_pill">Pasek MeeTune</string>
     <string name="meetune_widget_pill_desc">Wąski pasek z tytułem utworu i przyciskiem odtwarzania losowego</string>
     <string name="meetune_set_widgets">Widżety</string>
-    <string name="meetune_widgets_note">Przytrzymaj palec na ekranie głównym, dotknij opcji Widżety i wybierz MeeTube, aby dodać widżet Okładka MeeTune lub Pasek MeeTune. Po wstrzymaniu odtwarzania widżety pokazują ostatni utwór. Możesz go wznowić od tego samego miejsca.</string>
+    <string name="meetune_widgets_note">Przytrzymaj palec na ekranie głównym, dotknij opcji Widżety i wybierz codEEnum Multi-YouTube, aby dodać widżet Okładka MeeTune lub Pasek MeeTune. Po wstrzymaniu odtwarzania widżety pokazują ostatni utwór. Możesz go wznowić od tego samego miejsca.</string>
     <string name="meetune_mood">Muzyka na Twój nastrój</string>
     <string name="meetune_because_played">Podobne do słuchanego utworu</string>
     <string name="meetune_error">Nie udało się połączyć z YouTube Music.</string>
@@ -54,10 +54,10 @@
     <string name="meetune_set_customize">Personalizacja</string>
     <string name="meetune_set_brand_name">Nazwa MeeTune obok logo</string>
     <string name="meetune_set_brand_name_summary">Po wyłączeniu w rogu strony głównej widać tylko serce</string>
-    <string name="meetune_link_meetube">MeeTube →</string>
+    <string name="meetune_link_meetube">codEEnum Multi-YouTube →</string>
     <string name="meetune_link_meetune">MeeTune →</string>
     <string name="meetune_home_hint">Dotknij ikony, aby przejść do MeeTune</string>
-    <string name="meetune_meetube_hint">Dotknij ikony, aby przejść do MeeTube</string>
+    <string name="meetune_meetube_hint">Dotknij ikony, aby przejść do codEEnum Multi-YouTube</string>
     <string name="meetune_cached">Utwory w pamięci podręcznej</string>
     <string name="meetune_cached_summary">Do słuchania bez internetu</string>
     <string name="meetune_local">Muzyka z telefonu</string>
@@ -139,7 +139,7 @@
     <string name="meetune_eq">Korektor MeeTune</string>
     <string name="meetune_eq_sound">Dźwięk</string>
     <string name="meetune_eq_off">Wyłączony</string>
-    <string name="meetune_eq_note">Korektor zmienia brzmienie utworów w MeeTune, zanim dźwięk trafi do systemu. Filmy w MeeTube mają własne ustawienia dźwięku.</string>
+    <string name="meetune_eq_note">Korektor zmienia brzmienie utworów w MeeTune, zanim dźwięk trafi do systemu. Filmy w codEEnum Multi-YouTube mają własne ustawienia dźwięku.</string>
     <string name="meetune_eq_dynamic">Dynamiczny</string>
     <string name="meetune_eq_manual">Ręczny</string>
     <string name="meetune_eq_tone">Barwa</string>
@@ -310,7 +310,7 @@
     <string name="meetune_smooth_switch_hint">Zmiana utworu trwa za długo? Wyłącz opcję „Płynna zmiana utworów” w ustawieniach MeeTune</string>
     <string name="meetune_speed_dial_summary">Sekcja „Posłuchaj ponownie” na stronie głównej pokazuje po dziewięć kwadratowych kafelków na stronę</string>
     <string name="meetune_home_shortcut">Dodaj do ekranu głównego</string>
-    <string name="meetune_home_shortcut_summary">Ta ikona otwiera bezpośrednio MeeTune. Ten sam skrót znajdziesz w menu po przytrzymaniu ikony MeeTube.</string>
+    <string name="meetune_home_shortcut_summary">Ta ikona otwiera bezpośrednio MeeTune. Ten sam skrót znajdziesz w menu po przytrzymaniu ikony codEEnum Multi-YouTube.</string>
     <string name="meetune_set_playback">Odtwarzanie</string>
     <string name="meetune_stream_high">Wysoka</string>
     <string name="meetune_stream_high_summary">Najlepsza dostępna jakość utworu, do około 160 kb/s</string>
@@ -549,7 +549,7 @@
     <string name="meetune_lyrics_line">Tekst nad paskiem utworu</string>
     <string name="meetune_lyrics_line_summary">Śpiewany wers nad paskiem utworu. Po wyłączeniu tekst otworzysz przyciskiem tekstu</string>
     <string name="meetune_word_lyrics">Tekst słowo po słowie</string>
-    <string name="meetune_word_lyrics_summary">Podświetla każde słowo, gdy jest śpiewane, jeśli tekst ma takie znaczniki czasu. Po wyłączeniu podświetla się cały wers. Działa też w tekstach w MeeTube</string>
+    <string name="meetune_word_lyrics_summary">Podświetla każde słowo, gdy jest śpiewane, jeśli tekst ma takie znaczniki czasu. Po wyłączeniu podświetla się cały wers. Działa też w tekstach w codEEnum Multi-YouTube</string>
     <string name="meetune_filter_addons">Dodatki</string>
     <string name="meetune_sources">Źródła muzyki</string>
     <string name="meetune_sources_note">Wklej link do dodatku, aby odtwarzać muzykę z własnego serwera lub innego źródła. Działają tu dodatki stworzone dla BitChord. Utwory dostępne w dodatku grają z niego, a wszystko inne nadal z YouTube Music. Niektóre dodatki dostarczają też teksty lub informacje o utworach. Dotknij dodatku, aby zobaczyć jego ustawienia. MeeTune nie ma własnych źródeł, więc dodawaj tylko zaufane: widzą, czego szukasz i co odtwarzasz.</string>
